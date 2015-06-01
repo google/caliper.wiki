@@ -44,4 +44,4 @@ A microbenchmark usually can't provide a definitive, final answer to these quest
 
 ## How should I do it? ##
 
-Learn to use Caliper from the tutorial (link) and other examples (link). Then see JavaMicrobenchmarkReviewCriteria.
+Learn to use Caliper from the tutorial (link) and other examples (link). Then see [JavaMicrobenchmarkReviewCriteria](https://github.com/google/caliper/wiki/JavaMicrobenchmarkReviewCriteria).
